@@ -19,7 +19,6 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 ## Refactorings and other changes
 
 * Extract "diagram" core into separate package
-* Foreground task system for canvas (e.g. computing layout in worker)
 * Request splitting in `SparqlDataProvider` to avoid large queries
 
 # Versions
@@ -29,6 +28,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * [x] Allow to restrict fetched labels and property values by specified languages in `SparqlDataProvider`
 * [x] Move element type and property observers into hooks
 * [x] Keep failed fetch operation reason always available for display even after re-renders
+* [ ] Foreground task system for canvas (e.g. computing layout in worker)
 
 ## v0.24 (2024-03-27)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0240---2024-03-27)
