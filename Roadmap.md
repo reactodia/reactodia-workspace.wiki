@@ -1,0 +1,68 @@
+This is a high-level description for library changes and planned work.
+For detailed list of changes see [Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md).
+
+# Future
+
+## Features
+
+* "Snaplines" canvas widget to align elements in respect to each other
+* Entity/relation info panel
+* Background fetching status widget for links
+* "Highlighter" canvas widget to highlight connected elements on selection or hover
+* Customizable background (or theme) for canvas
+* Localization
+* Hierarchical layout algorithm (e.g. Eclipse ELK)
+* Link type option for `SelectionActionEstablishLink`
+* Simple JSON data provider
+* Keyboard shortcuts and keyboard focus handling (e.g. Delete only when canvas is focused)
+
+## Refactorings and other changes
+
+* Extract "diagram" core into separate package
+* Foreground task system for canvas (e.g. computing layout in worker)
+* Request splitting in `SparqlDataProvider` to avoid large queries
+
+# Versions
+
+## v0.25 (TBD)
+* [x] Entity and relation groups on canvas
+* [x] Allow to restrict fetched labels and property values by specified languages in `SparqlDataProvider`
+* [x] Move element type and property observers into hooks
+* [x] Keep failed fetch operation reason always available for display even after re-renders
+
+## v0.24 (2024-03-27)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0240---2024-03-27)
+* [x] Track and display fetching state for the graph data
+* [x] Support React component lifecycle for Link templates
+* [x] Compute graph layout using web workers
+* [x] Use React hooks to access workspace and canvas context
+* [x] Support React 18 `StrictMode` workspace loading
+
+## v0.23 (2023-12-11)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0230---2023-12-11)
+* [x] Support customizable `Toolbar` widget with its actions decomposed into separate components
+* [x] Add `Selection` canvas widget with rectangular element selection
+* [x] Make `Halo`, `HaloLink` and `Selection` widgets customizable via action components
+* [x] Multi-navigation when multiple elements are selected
+* [x] Customizable stroke and fill styles in Navigator and improve default colors
+* [x] Improved accessibility attribute placement
+
+## v0.22 (2023-11-24)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0220---2023-11-24)
+* [x] Support resources represented by blank nodes in `RdfDataProvider`
+* [x] Native scroll and pan in `PaperArea` using mouse wheel or touch input
+* [x] Improved touch input: native pan scroll and custom pinch zoom
+* [x] Improve default toolbar UI with the dropdown menu
+* [x] Optimize canvas rendering, reducing unnecessary React updates and DOM reflows
+
+## v0.21 (2023-11-21)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0210---2023-11-21)
+* [x] Minor release with fixes
+
+## v0.20 (2023-11-16)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0200---2023-11-16)
+* [x] Forked from Ontodia project, including branding and CSS class changes
+* [x] Customizable workspace structure via separate components for overall layout, canvas and its widgets
+* [x] Use in-memory `CommandHistory` implementation by default
+* [x] Bundle subset of [Codicons](https://github.com/microsoft/vscode-codicons) for icons instead of Font Awesome
+* [x] Major technical upgrades (compiler, supported React version, RDF/JS-compatible terms)
