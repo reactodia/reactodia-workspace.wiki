@@ -28,7 +28,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * [x] Allow to restrict fetched labels and property values by specified languages in `SparqlDataProvider`
 * [x] Move element type and property observers into hooks
 * [x] Keep failed fetch operation reason always available for display even after re-renders
-* [ ] Foreground task system for canvas (e.g. computing layout in worker)
+* [x] Foreground task system for canvas (e.g. computing layout in worker)
 
 ## v0.24 (2024-03-27)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0240---2024-03-27)
@@ -61,7 +61,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 ## v0.20 (2023-11-16)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0200---2023-11-16)
-* [x] Forked from Ontodia project, including branding and CSS class changes
+* [x] Forked from Ontodia project, change branding and CSS class prefixes
 * [x] Customizable workspace structure via separate components for overall layout, canvas and its widgets
 * [x] Use in-memory `CommandHistory` implementation by default
 * [x] Bundle subset of [Codicons](https://github.com/microsoft/vscode-codicons) for icons instead of Font Awesome
