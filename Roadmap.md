@@ -3,7 +3,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Future
 
-## Features
+## Potential features
 
 * "Snaplines" canvas widget to align elements in respect to each other
 * Entity/relation info panel
@@ -13,8 +13,12 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * Localization
 * Hierarchical layout algorithm (e.g. Eclipse ELK)
 * Link type option for `SelectionActionEstablishLink`
-* Simple JSON data provider
 * Keyboard shortcuts and keyboard focus handling (e.g. Delete only when canvas is focused)
+* Curved link geometry
+
+## Ways to explore
+* Simple JSON data provider
+* In/out ports on elements
 
 ## Refactorings and other changes
 
