@@ -28,6 +28,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 # Versions
 
 ## v0.25 (2024-08-31)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0250---2024-08-31)
 * [x] Entity and relation grouping on canvas
 * [x] Allow to restrict fetched labels and property values by specified languages in `SparqlDataProvider`
 * [x] Move element type and property observers into hooks
