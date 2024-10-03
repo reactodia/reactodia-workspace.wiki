@@ -27,6 +27,10 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
+## v0.26
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
+* [ ] Reference API documentation for all exported components and services
+
 ## v0.25 (2024-08-31)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0250---2024-08-31)
 * [x] Entity and relation grouping on canvas
