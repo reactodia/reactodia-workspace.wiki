@@ -27,7 +27,8 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
 * [x] Reference API documentation for all exported components and services
 * [x] Incremental links fetching from `DataProvider` only for added elements
-* [ ] Request chunking in `SparqlDataProvider` to avoid large queries
+* [x] Request chunking in `SparqlDataProvider` to avoid large queries
+* [ ] Link caching in `IndexedDbCachedProvider` to perfectly mirror sub-graphs from another data provider
 
 ## v0.25 (2024-08-31)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0250---2024-08-31)
