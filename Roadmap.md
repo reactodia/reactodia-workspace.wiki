@@ -23,12 +23,16 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.26
+## v0.27
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
+* [ ] Search-centric default workspace layout via `ToolbarSearch`
+
+## v0.26
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0260---2024-11-17)
 * [x] Reference API documentation for all exported components and services
 * [x] Incremental links fetching from `DataProvider` only for added elements
 * [x] Request chunking in `SparqlDataProvider` to avoid large queries
-* [ ] Link caching in `IndexedDbCachedProvider` to perfectly mirror sub-graphs from another data provider
+* [x] Link caching in `IndexedDbCachedProvider` to perfectly mirror sub-graphs from another data provider
 
 ## v0.25 (2024-08-31)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0250---2024-08-31)
