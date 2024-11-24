@@ -9,14 +9,15 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * Entity/relation info panel
 * Background fetching status widget for links
 * "Highlighter" canvas widget to highlight connected elements on selection or hover
-* Customizable background (or theme) for canvas
-* Localization
+* Customizable background for canvas
+* Localization support
 * Hierarchical layout algorithm (e.g. Eclipse ELK)
 * Link type option for `SelectionActionEstablishLink`
 * Keyboard shortcuts and keyboard focus handling (e.g. Delete only when canvas is focused)
 * Curved link geometry
 
 ## Ways to explore
+* Basic design system for margins, sizes, colors, borders, etc
 * Simple JSON data provider
 * In/out ports on elements
 * Extract "diagram" core into a separate package
@@ -25,7 +26,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 ## v0.27
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
-* [ ] Search-centric default workspace layout via `ToolbarSearch`
+* [x] Search-centric default workspace layout via `ToolbarSearch`
 
 ## v0.26
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0260---2024-11-17)
