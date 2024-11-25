@@ -28,7 +28,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
 * [x] Search-centric default workspace layout via `ToolbarSearch`
 
-## v0.26
+## v0.26 (2024-11-17)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0260---2024-11-17)
 * [x] Reference API documentation for all exported components and services
 * [x] Incremental links fetching from `DataProvider` only for added elements
