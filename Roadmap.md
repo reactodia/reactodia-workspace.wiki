@@ -29,7 +29,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * [x] Search-centric default workspace layout via `UnifiedSearch`
 * [x] Improve default look for the overlay dialogs
 * [x] Ability to dock canvas viewport widgets to any side/corner without style overrides
-* [ ] Improve `MetadataProvider` and `ValidationProvider` contracts for the graph authoring
+* [x] Improve `MetadataProvider` and `ValidationProvider` contracts for the graph authoring
 
 ## v0.26 (2024-11-17)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0260---2024-11-17)
