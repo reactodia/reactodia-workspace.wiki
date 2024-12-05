@@ -24,8 +24,13 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.27
+## v0.28
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
+* [ ] I18n and localization support
+* [ ] Basic theming support (dark mode, design system elements)
+
+## v0.27
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0270---2024-12-05)
 * [x] Search-centric default workspace layout via `UnifiedSearch`
 * [x] Improve default look for the overlay dialogs
 * [x] Ability to dock canvas viewport widgets to any side/corner without style overrides
