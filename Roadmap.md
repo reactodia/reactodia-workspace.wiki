@@ -24,12 +24,12 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.28
+## v0.28 (Future)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
 * [ ] I18n and localization support
 * [ ] Basic theming support (dark mode, design system elements)
 
-## v0.27
+## v0.27 (2024-12-05)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0270---2024-12-05)
 * [x] Search-centric default workspace layout via `UnifiedSearch`
 * [x] Improve default look for the overlay dialogs
