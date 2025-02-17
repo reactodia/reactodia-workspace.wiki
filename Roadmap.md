@@ -24,7 +24,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 ## v0.28 (Future)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
 * [x] I18n and localization support
-* [ ] Basic theming support (dark mode, canvas background style, design system elements)
+* [x] Basic theming support (dark mode, canvas background style, design system elements)
 
 ## v0.27 (2024-12-05)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0270---2024-12-05)
