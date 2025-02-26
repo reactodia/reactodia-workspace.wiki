@@ -15,16 +15,16 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * Curved link geometry
 
 ## Ways to explore
-* Simple JSON data provider
 * In/out ports on elements
 * Extract "diagram" core into a separate package
 
 # Versions
 
-## v0.28 (Future)
+## v0.28 (2025-02-26)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
 * [x] I18n and localization support
 * [x] Basic theming support (dark mode, canvas background style, design system elements)
+* [x] Add, remove or modify simple literal property values in the "Edit entity" dialog
 
 ## v0.27 (2024-12-05)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0270---2024-12-05)
