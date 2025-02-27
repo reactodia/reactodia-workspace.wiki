@@ -4,24 +4,24 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 # Future
 
 ## Potential features
-
 * "Snaplines" canvas widget to align elements in respect to each other
 * Entity/relation info panel
 * Background fetching status widget for links
 * "Highlighter" canvas widget to highlight connected elements on selection or hover
 * Hierarchical layout algorithm (e.g. Eclipse ELK)
 * Link type option for `SelectionActionEstablishLink`
-* Keyboard shortcuts and keyboard focus handling (e.g. Delete only when canvas is focused)
-* Curved link geometry
-
-## Ways to explore
 * In/out ports on elements
-* Extract "diagram" core into a separate package
+* Extract scalable canvas and ref-counted web workers into a separate packages
 
 # Versions
 
+## v0.29 (Unreleased)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
+* [ ] Curved link geometry
+* [ ] Keyboard shortcuts and keyboard focus handling (e.g. Delete only when canvas is focused)
+
 ## v0.28 (2025-02-26)
-[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#latest)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0270---2025-02-26)
 * [x] I18n and localization support
 * [x] Basic theming support (dark mode, canvas background style, design system elements)
 * [x] Add, remove or modify simple literal property values in the "Edit entity" dialog
