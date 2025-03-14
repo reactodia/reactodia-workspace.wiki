@@ -19,7 +19,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
 * [x] Round (elliptical-shaped) elements
 * [x] Smooth-curved links (via cubic Bézier curves)
-* [ ] Keyboard shortcuts and keyboard focus handling (e.g. Delete only when canvas is focused)
+* [x] Improve keyboard focus handling (e.g. pressing `Delete` only performs when the canvas is focused)
 
 ## v0.28 (2025-02-26)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0270---2025-02-26)
