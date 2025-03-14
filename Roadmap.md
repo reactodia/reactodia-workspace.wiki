@@ -9,7 +9,6 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * Background fetching status widget for links
 * "Highlighter" canvas widget to highlight connected elements on selection or hover
 * Hierarchical layout algorithm (e.g. Eclipse ELK)
-* Link type option for `SelectionActionEstablishLink`
 * In/out ports on elements
 * Extract scalable canvas and ref-counted web workers into a separate packages
 
