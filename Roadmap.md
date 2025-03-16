@@ -10,7 +10,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * "Highlighter" canvas widget to highlight connected elements on selection or hover
 * Hierarchical layout algorithm (e.g. Eclipse ELK)
 * In/out ports on elements
-* Extract scalable canvas and ref-counted web workers into a separate packages
+* Separate package for a scalable/pannable canvas
 
 # Versions
 
