@@ -16,8 +16,9 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 ## v0.30 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
-* [ ] Compatibility with [React v19](https://react.dev/blog/2024/12/05/react-19)
-* [ ] Support relation properties editing
+* [x] Compatibility with [React v19](https://react.dev/blog/2024/12/05/react-19)
+* [x] Support relation properties editing
+* [x] Gradual inputs customization for the built-in properties editor
 
 ## v0.29 (2025-03-24)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0290---2025-03-24)
