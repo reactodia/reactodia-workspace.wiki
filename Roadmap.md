@@ -20,7 +20,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * [x] Support relation properties editing
 * [x] Gradual inputs customization for the built-in properties editor
 * [x] Additional decorations for canvas elements
-* [ ] Customizable keyboard hotkeys for various canvas actions
+* [x] Customizable keyboard hotkeys for various canvas actions
 
 ## v0.29 (2025-03-24)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0290---2025-03-24)
