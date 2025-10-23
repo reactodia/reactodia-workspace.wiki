@@ -14,7 +14,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.30 (Unreleased)
+## v0.31 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
 * [x] Simplify canvas widgets placement at one or multiple layers with `CanvasPlaceAt` component
 
