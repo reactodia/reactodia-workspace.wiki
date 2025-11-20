@@ -14,14 +14,18 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.31 (Unreleased)
+## v0.32 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
+
+## v0.31 (2025-11-15)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0310---2025-11-15)
 * [x] Simplify canvas widgets placement at one or multiple layers with `CanvasPlaceAt` component
 * [x] Custom JSON-serializable cell types derived from `Element` or `Link`
 * [x] Diagram-only annotation elements and links
 * [x] User-resizable elements
 * [x] Customize link template separately for each link instead of only by the link type IRI
 * [x] Keyboard hotkeys for `LinkAction` components
+* [x] Configurable `DropOnCanvas` to customize whether a drop operation is allowed and what to place on the canvas
 
 ## v0.30 (2025-06-15)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0300---2025-06-15)
@@ -30,6 +34,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * [x] Gradual inputs customization for the built-in properties editor
 * [x] Additional decorations for canvas elements
 * [x] Customizable keyboard hotkeys for various canvas actions
+
 
 ## v0.29 (2025-03-24)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0290---2025-03-24)
