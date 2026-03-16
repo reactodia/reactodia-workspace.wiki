@@ -14,8 +14,20 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.32 (Unreleased)
+## v0.34 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
+* [ ] Extend built-in form inputs: select and file inputs
+* [ ] Extract build-in form support into a separate entry point
+* [ ] Preparations to extract scalable/pannable canvas into a separate package
+
+## v0.33 (2025-03-16)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0330---2026-03-16)
+* [x] Align basic metadata for editing an entity or relation properties with [SHACL](https://www.w3.org/TR/shacl/)
+* [x] Maintenance and upkeep for the library: fixes and non-breaking API improvements
+
+## v0.32 (2026-03-10)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0320---2026-03-10)
+* [x] Maintenance and upkeep for the library: fixes and non-breaking API improvements
 
 ## v0.31 (2025-11-15)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0310---2025-11-15)
