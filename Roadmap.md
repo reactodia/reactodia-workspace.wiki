@@ -20,8 +20,8 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 * [x] Proper graph manipulation on touchscreen devices
 * [x] Customize resource anchors and resolve asset URLs
 * [x] Customize default dialog sizes for dialogs and persist user-changed sizes
-* [ ] Extend built-in form inputs: select and file inputs
-* [ ] Extract build-in form support into a separate entry point
+* [x] Extend built-in form inputs: select and file inputs
+* [x] Extract build-in form support into a separate entry point
 
 ## v0.33 (2025-03-16)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0330---2026-03-16)
