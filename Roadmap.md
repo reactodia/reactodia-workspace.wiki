@@ -16,6 +16,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 ## v0.35 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
+* [ ] Make build-in components more accessible, including keyboard navigation for `ClassTree`, `InstancesSearch`, etc
 
 ## 0.34 (2025-03-25)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0340---2026-03-25)
