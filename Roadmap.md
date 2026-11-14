@@ -14,12 +14,17 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 # Versions
 
-## v0.35 (Unreleased)
+## v0.36 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
+* [ ] AST-based lookup patterns in `DataProvider` with customizable entity search pattern builder UI
+* [x] Improved SPARQL provider compatibility with Virtuoso endpoints
+
+## v0.35 (2026-06-21)
+[See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0350---2026-06-21)
 * [x] Make build-in components more accessible, including keyboard navigation for `ClassTree`, `InstancesSearch`, etc
 * [x] Standalone workspace state (context) to allow for more control over workspace lifecycle
 
-## 0.34 (2025-03-25)
+## v0.34 (2025-03-25)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#0340---2026-03-25)
 * [x] Preparations to extract scalable/pannable canvas into a separate package
 * [x] Proper graph manipulation on touchscreen devices
