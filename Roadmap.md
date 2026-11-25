@@ -16,7 +16,7 @@ For detailed list of changes see [Changelog](https://github.com/reactodia/reacto
 
 ## v0.36 (Unreleased)
 [See in Changelog](https://github.com/reactodia/reactodia-workspace/blob/master/CHANGELOG.md#unreleased)
-* [ ] AST-based lookup patterns in `DataProvider` with customizable entity search pattern builder UI
+* [x] AST-based lookup patterns in `DataProvider` with customizable entity search pattern builder UI
 * [x] Improved SPARQL provider compatibility with Virtuoso endpoints
 
 ## v0.35 (2026-06-21)
